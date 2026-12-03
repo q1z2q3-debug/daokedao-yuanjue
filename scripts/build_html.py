@@ -236,7 +236,7 @@ frontis_html = kit.frontis(
     lines=[("底本", "唐·佛陀多罗译一卷 T17n0842（大正藏第17册），单译孤本"),
            ("体例", "一卷 · 义理分章 · 每章七段 · 历代诸说小栏"),
            ("参证", "楞严真心 · 起信二门 · 坛经自性；雄东融西旁参"),
-           ("版本", "v0.1.0 · 二〇二六年十二月")],
+           ("版本", "v0.1.1 · 二〇二六年十二月")],
     seal="觉",
 )
 
@@ -358,7 +358,7 @@ HTML = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 __FAVICON__
-<title>润泽说 道可道之起信论 · 阅读版</title>
+<title>润泽说 道可道之圆觉经 · 阅读版</title>
 <style>__CSS__</style>
 </head>
 <body>
@@ -367,7 +367,7 @@ __FAVICON__
   __FRONTIS__
   <nav class="toc"><h4>目　录</h4><div class="search"><input id="q" type="text" autocomplete="off" placeholder="检索名相、人物、概念…"><div class="sr" id="sr" hidden></div></div>__NAV__</nav>
   <main>__BODY__</main>
-  <div class="foot">润泽说 道可道之起信论 · 通释<br>一心开二门，真如与生灭；不觉还觉，信入修行</div>
+  <div class="foot">润泽说 道可道之圆觉经 · 通释<br>圆觉一心，十二菩萨请法；迷悟不离，由幻还觉</div>
 </div>
 <div id="progress"></div>
 <script>__JS__</script>

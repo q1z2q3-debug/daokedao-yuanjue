@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "若引用本书，请用下列格式。"
 title: "润泽说 道可道之圆觉经"
-abstract: "《大方广圆觉修多罗了义经》通释：以圆觉一心为纲，辨清净觉地本自圆满、无明如空花、由幻还觉与随顺圆修。一卷十二章七段体例，单译孤本底本 T17n0842；真伪考辨另置附录、两存并陈。立项骨架 v0.1.0，通序与第一章文殊章底本录入，余章深解、诸说与义理图待回填，义理待作者定见复核。"
+abstract: "《大方广圆觉修多罗了义经》通释：以圆觉一心为纲，辨清净觉地本自圆满、无明如空花、由幻还觉与随顺圆修。一卷十二章七段体例，单译孤本底本 T17n0842；真伪考辨另置附录、两存并陈。v0.1.1 第一章文殊章七段样板成稿，余十一章深解、诸说与义理图待回填，义理待作者定见复核。"
 authors:
   - name: "润泽"
 date-released: 2026-12-03
-version: 0.1.0
+version: 0.1.1
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/q1z2q3-debug/daokedao-yuanjue"
 url: "https://q1z2q3-debug.github.io/daokedao-yuanjue/"
