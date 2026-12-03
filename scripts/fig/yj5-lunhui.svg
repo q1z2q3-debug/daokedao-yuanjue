@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">图五　轮回根本·爱欲为根</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<path d="M280,210 Q280,150 380,150 Q480,150 480,210 Q480,270 380,270 Q280,270 280,210" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.2"/>
+<text x="380" y="218" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">轮回相续</text>
+<circle cx="380" cy="270" r="5" fill="#994433"/>
+<text x="380" y="292" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">爱欲为根</text>
+<rect x="116" y="322" width="92" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="162" y="345" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">未成佛</text>
+<rect x="220" y="322" width="92" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="266" y="345" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">声闻缘觉</text>
+<rect x="324" y="322" width="92" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="345" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">菩萨</text>
+<rect x="428" y="322" width="92" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="474" y="345" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">如来圆觉</text>
+<rect x="532" y="322" width="92" height="38" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="578" y="345" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">外道种姓</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">爱欲为轮回根，五性随障差别</text>
+</svg>
