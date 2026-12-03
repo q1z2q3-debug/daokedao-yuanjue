@@ -3,8 +3,8 @@
   "out": "daokedao-yuanjue",
   "package": "com.daokedao.yuanjue",
   "app_name": "道可道·圆觉经",
-  "version_code": 200,
-  "version_name": "0.2.0",
+  "version_code": 300,
+  "version_name": "0.3.0",
   "docs": "docs",
   "entry": "book.html",
   "copy_files": [
