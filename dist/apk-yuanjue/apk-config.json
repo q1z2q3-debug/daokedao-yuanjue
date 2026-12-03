@@ -1,0 +1,30 @@
+{
+  "slug": "yuanjue",
+  "out": "daokedao-yuanjue",
+  "package": "com.daokedao.yuanjue",
+  "app_name": "道可道·圆觉经",
+  "version_code": 100,
+  "version_name": "0.1.0",
+  "docs": "docs",
+  "entry": "book.html",
+  "copy_files": [
+    "book.html"
+  ],
+  "copy_dirs": [],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-yuanjue/",
+    "https://q1z2q3-debug.github.io/daokedao-yuanjue",
+    "/daokedao-yuanjue/"
+  ],
+  "bare_index_fix": false,
+  "strip_blocks": [],
+  "strip_hrefs": ["sitemap.xml"],
+  "strip_link_regex": ["fonts/css2"],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": ["/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc", 2],
+      "700": ["/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", 2]
+    }
+  }
+}

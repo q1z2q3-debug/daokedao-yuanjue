@@ -1,0 +1,15 @@
+_shots/
+__pycache__/
+*.pyc
+.DS_Store
+
+# APK 构建中间物（assets 与 build 可由 scripts/build_apk_assets.py + dist/apk-yuanjue/build.sh 重建）
+dist/apk-*/app/src/main/assets/
+dist/apk-*/build/
+dist/*.apk
+*.idsig
+.debug.keystore
+.tmp-yj/
+
+# 注疏本地归档（可从 CBETA 重下，不入库）
+notes/commentary/
