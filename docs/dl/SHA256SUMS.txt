@@ -1,1 +1,2 @@
 8602fdae1cafffcc336c6eaeb7fc9d01cfd67799fe774f5fb9cf09f40908022b  daokedao-yuanjue-v0.4.4.apk
+2c58dd2126d14ba0ca58011db1c19fdebeaf47b0f9b4b2f5bba3525a4c2e0407  daokedao-yuanjue-v0.4.9.apk
