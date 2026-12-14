@@ -5,7 +5,7 @@ abstract: "《大方广圆觉修多罗了义经》通释：以圆觉一心为纲
 authors:
   - name: "润泽"
 date-released: 2026-12-04
-version: 0.4.4
+version: 0.4.9
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/q1z2q3-debug/daokedao-yuanjue"
 url: "https://q1z2q3-debug.github.io/daokedao-yuanjue/"
